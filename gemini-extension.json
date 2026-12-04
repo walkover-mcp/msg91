@@ -1,0 +1,11 @@
+{
+  "name": "msg91",
+  "version": "1.0.0",
+  "description": "MSG91 is a cloud communication platform that helps businesses improve customer engagement, streamline communication workflows, and increase operational efficiency through reliable, multi-channel communication solutions.",
+  "mcpServers": {
+    "msg91": {
+      "httpUrl": "https://mcp.msg91.com/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
