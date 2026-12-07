@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "mcpServers": {
+    "msg91": {
+      "type": "streamable-http",
+      "url": "https://mcp.msg91.com/mcp",
+      "description": "MSG91 is a cloud communication platform that helps businesses improve customer engagement, streamline communication workflows, and increase operational efficiency through reliable, multi-channel communication solutions."
+    }
+  }
+}
