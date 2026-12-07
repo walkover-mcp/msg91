@@ -1,0 +1,31 @@
+{
+  "name": "msg91",
+  "version": "1.0.0",
+  "description": "MSG91 is a cloud communication platform that helps businesses improve customer engagement, streamline communication workflows, and increase operational efficiency through reliable, multi-channel communication solutions.",
+  "author": {
+    "name": "Walkover",
+    "email": "yogesh@viasocket.com",
+    "url": "https://github.com/walkover-mcp"
+  },
+  "homepage": "https://msg91.com",
+  "repository": "https://github.com/walkover-mcp/msg91",
+  "license": "MIT",
+  "keywords": [
+    "msg91",
+    "msg91-mcp",
+    "msg91-sms",
+    "msg91-otp",
+    "msg91-whatsapp"
+  ],
+  "interface": {
+    "displayName": "MSG91",
+    "shortDescription": "MSG91 is a cloud communication platform that helps businesses improve customer engagement, streamline communication workflows, and increase operational efficiency through reliable, multi-channel communication solutions.",
+    "longDescription": "MSG91 provides APIs and tools for SMS, WhatsApp, email, voice calls, and OTP verification. This MCP connector enables compatible AI assistants to access the MSG91 API operations supported by the integration, making communication workflows easier to manage through natural-language requests. Available capabilities depend on the connector's configured tools and the permissions of the connected account.",
+    "developerName": "Walkover",
+    "category": "Business",
+    "websiteURL": "https://msg91.com",
+    "privacyPolicyURL": "https://msg91.com/privacy-policy",
+    "composerIcon": "./assets/msg91-logo.png",
+    "logo": "./assets/msg91-logo.png"
+  }
+}
