@@ -1,0 +1,26 @@
+{
+  "name": "msg91",
+  "version": "1.0.0",
+  "description": "MSG91 is a cloud communication platform that helps businesses improve customer engagement, streamline communication workflows, and increase operational efficiency through reliable, multi-channel communication solutions.",
+  "author": {
+    "name": "Walkover",
+    "url": "https://github.com/walkover-mcp"
+  },
+  "homepage": "https://msg91.com",
+  "repository": "https://github.com/walkover-mcp/msg91",
+  "license": "MIT",
+  "keywords": [
+    "msg91",
+    "msg91 mcp",
+    "msg91 sms",
+    "msg91 otp",
+    "msg91 whatsapp"
+  ],
+  "logo": "assets/msg91-logo.png",
+  "mcpServers": {
+    "msg91": {
+      "type": "http",
+      "url": "https://mcp.msg91.com/mcp"
+    }
+  }
+}
