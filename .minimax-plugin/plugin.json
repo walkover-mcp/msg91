@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "name": "msg91",
+  "displayName": "MSG91",
+  "version": "1.0.0",
+  "description": "MSG91 is a cloud communication platform that helps businesses improve customer engagement, streamline communication workflows, and increase operational efficiency through reliable, multi-channel communication solutions.",
+  "author": "Walkover",
+  "icon": "assets/msg91-logo.png",
+  "category": "Business",
+  "exampleQueries": [],
+  "apps": [],
+  "mcpServers": [
+    "msg91.mcp.json"
+  ],
+  "skills": []
+}
