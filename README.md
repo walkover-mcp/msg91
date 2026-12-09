@@ -119,22 +119,3 @@ mcp_servers:
     trust: untrusted
 ```
 Keep the trust line on newer Hermes versions too. YOLO mode (`/yolo`, `--yolo`) and `approvals.mode: off` also skip this prompt, so leave them off while the MSG91 server is enabled.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
