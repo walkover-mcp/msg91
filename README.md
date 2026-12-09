@@ -14,7 +14,6 @@ This is a remote MCP server (Streamable HTTP) at `https://mcp.msg91.com/mcp`. No
 | `quickstart-msg91` | How to run any MSG91 API from the terminal |
 | `call_any_api_of_msg91` | Call an MSG91 API on your signed-in account (can send SMS, WhatsApp, email and voice messages) |
 
-
 ## Connect from Cline
 Install it from the Cline MCP Marketplace, or open **MCP Servers → Configure MCP Servers** and add this to `cline_mcp_settings.json`:
 ```json
