@@ -62,3 +62,37 @@ mcp-publisher publish
 
 ## Links
 - Website: https://msg91.com
+
+## Using with GitHub Copilot
+
+This repository is also a GitHub Copilot plugin (Agent Plugins v1.0.0): `plugin.json`, `mcp.json` for the remote server, and a skill, [`skills/msg91-messaging-workflows`](skills/msg91-messaging-workflows/SKILL.md), that tells Copilot how to use the MSG91 tools and what to ask you before it acts.
+
+### Install
+In Copilot CLI:
+```bash
+copilot plugin install walkover-mcp/msg91
+```
+or, inside an interactive session, `/plugin install walkover-mcp/msg91`. To add only the server, without the skill:
+```bash
+copilot mcp add --transport http msg91 https://mcp.msg91.com/mcp
+```
+
+### Sign in
+There is no API key. The first time a tool needs your account, Copilot CLI opens a browser window for the MSG91 sign-in (OAuth). If `/mcp` shows the `msg91` server as `needs-auth`, run `/mcp auth msg91` (use the server name `/mcp` shows). The plugin stores no credentials.
+
+### First test prompt
+> Using MSG91, which endpoint sends an OTP by SMS and what parameters does it need? Read the docs only; send nothing.
+
+### What the skill adds
+- **Find the right MSG91 API and its exact parameters**: `quickstart-msg91`, `search_msg91_docs`, then `get_msg91_api_docs` down to one endpoint as an OpenAPI file, summarised with required parameters and what depends on your MSG91 account.
+- **Add OTP or notification sending to an application**: writes the integration with the auth key, template ids and sender values read from environment variables, a mocked test, and no call to the live API.
+- **Prepare and send one test message**: a confirmation block with channel, endpoint, recipient, content and cost note, then one call (or a command you run yourself in your own terminal).
+
+### Safety
+- Nothing is sent without a confirmation block (channel, endpoint, recipient, content, possible charges) and an explicit yes.
+- Test sends go only to a recipient you name in the conversation, one at a time.
+- The MSG91 auth key is never asked for, printed, stored or committed; code reads it from the environment.
+- Sign-in to the MCP server is OAuth in your browser; the plugin stores no credentials.
+- What each tool reads, sends and changes is listed in [`skills/msg91-messaging-workflows/references/safety-and-data.md`](skills/msg91-messaging-workflows/references/safety-and-data.md).
+
+The `npx docstar-cli` example in "Calling the MSG91 API" above is a separate command-line tool that you run yourself in your own terminal. This plugin does not install it or run it. Copilot only prepares the command for you, and the CLI asks for your MSG91 auth key in your terminal, never in the chat.
