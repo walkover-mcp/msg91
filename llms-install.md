@@ -38,3 +38,5 @@ The CLI asks for the user's MSG91 authkey in the terminal (hidden) and can save 
 - `search_msg91_docs`: search the MSG91 documentation with a natural-language question.
 - `get_msg91_api_docs`: browse the MSG91 API docs module by module, down to one endpoint as an OpenAPI file.
 - `quickstart-msg91`: how to run any MSG91 API from the terminal.
+- `call_any_api_of_msg91`: call an MSG91 API on the signed-in account; it can send messages, so confirm recipient and content first.
+
