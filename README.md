@@ -96,3 +96,45 @@ There is no API key. The first time a tool needs your account, Copilot CLI opens
 - What each tool reads, sends and changes is listed in [`skills/msg91-messaging-workflows/references/safety-and-data.md`](skills/msg91-messaging-workflows/references/safety-and-data.md).
 
 The `npx docstar-cli` example in "Calling the MSG91 API" above is a separate command-line tool that you run yourself in your own terminal. This plugin does not install it or run it. Copilot only prepares the command for you, and the CLI asks for your MSG91 auth key in your terminal, never in the chat.
+
+## Using with Hermes Agent
+
+This repository is also a Hermes Agent plugin. The package marks the MSG91 server `trust: untrusted`, so Hermes asks you before each MSG91 tool call that is not marked read-only.
+
+### Install
+```bash
+hermes plugins install msg91
+hermes plugins enable msg91
+```
+
+### Sign in (two steps)
+```bash
+hermes mcp add msg91 --url https://mcp.msg91.com/mcp --auth oauth
+hermes config set mcp_servers.msg91.trust untrusted
+```
+The first command opens the MSG91 sign-in (OAuth); Hermes stores and refreshes the token. It also writes an `mcp_servers.msg91` entry in `config.yaml`, and that entry replaces the package's own server entry. On Hermes 0.23.6 and earlier this drops the package's `trust: untrusted`, so the second command puts it back and keeps the approval prompt. You can instead add the line yourself:
+```yaml
+mcp_servers:
+  msg91:
+    trust: untrusted
+```
+Keep the trust line on newer Hermes versions too. YOLO mode (`/yolo`, `--yolo`) and `approvals.mode: off` also skip this prompt, so leave them off while the MSG91 server is enabled.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
